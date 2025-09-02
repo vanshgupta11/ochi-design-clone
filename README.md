@@ -1,12 +1,26 @@
-# React + Vite
+# Ochi.design Clone 🎨  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and interactive clone of [Ochi.design](https://ochi.design/) built with **React**, **Framer Motion**, and **Locomotive Scroll**.  
+This project focuses on smooth animations, scroll interactions, and a pixel-perfect UI experience.  
 
-Currently, two official plugins are available:
+🌐 Live Demo → [View Here](https://fastidious-boba-293c66.netlify.app/)  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Tech Stack  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ React – Component-based UI  
+- 🎬 Framer Motion – For animations and transitions  
+- 🌀 Locomotive Scroll – Smooth scrolling and scroll-triggered effects  
+- 🎨 CSS / Tailwind (if used) – Styling  
+
+---
+
+## ✨ Features  
+
+- Smooth parallax scrolling with Locomotive Scroll  
+- Fluid animations powered by Framer Motion  
+- Responsive and modern UI  
+- Pixel-perfect design inspired by [Ochi.design](https://ochi.design/)  
+
+
